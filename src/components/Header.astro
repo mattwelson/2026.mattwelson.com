@@ -5,7 +5,9 @@ import HeaderLink from './HeaderLink.astro';
 
 <header>
 	<nav>
-		<h2><a href="/">{SITE_TITLE}</a></h2>
+		<h2 class="group relative"><a href="/">
+			<span class="group-hover:opacity-0">Matt Welson</span>
+		<span class="font-mono opacity-0 group-hover:opacity-100 absolute left-4">mattwelson.com</span></a></h2>
 		<div class="internal-links">
 			<HeaderLink href="/">Home</HeaderLink>
 			<HeaderLink href="/blog">Blog</HeaderLink>
